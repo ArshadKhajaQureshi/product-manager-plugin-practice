@@ -5,12 +5,12 @@
   "version": "1.0.0",
   "description": "Natural-language tools for the Product Management API. List, search, and create products from any Claude Code session.",
   "author": {
-    "name": "Your Team",
-    "email": "engineering@yourcompany.com",
-    "url": "https://github.com/your-org/product-manager-plugin"
+    "name": "Faizan Dec batch",
+    "email": "arshad.qureshi@koenig-solutions.com",
+    "url": "https://github.com/ArshadKhajaQureshi"
   },
-  "homepage": "https://github.com/your-org/product-manager-plugin",
-  "repository": "https://github.com/your-org/product-manager-plugin",
+  "homepage": "https://github.com/ArshadKhajaQureshi/product-manager-plugin-practice",
+  "repository": "https://github.com/ArshadKhajaQureshi/product-manager-plugin-practice",
   "license": "MIT",
   "keywords": ["products", "catalogue", "api", "management"],
   "mcpServers": {
